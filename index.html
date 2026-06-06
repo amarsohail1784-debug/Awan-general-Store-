@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awan General Store | Premium Quality Daily Essentials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    
+    <!-- Header -->
+    <header class="bg-emerald-700 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                <i class="fa-solid fa-shop text-3xl text-amber-400"></i>
+                <div>
+                    <h1 class="text-2xl font-bold tracking-wide">Awan General Store</h1>
+                    <p class="text-xs text-emerald-200">Your Trusted Daily Partner • J&K</p>
+                </div>
+            </div>
+            <nav class="flex space-x-6 text-sm font-medium">
+                <a href="#home" class="hover:text-amber-400 transition">Home</a>
+                <a href="#catalog" class="hover:text-amber-400 transition">Catalog</a>
+                <a href="#about" class="hover:text-amber-400 transition">About</a>
+                <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-emerald-900 text-white py-20 px-4 text-center" style="background-image: linear-gradient(rgba(4, 120, 87, 0.85), rgba(4, 120, 87, 0.95));">
+        <div class="max-w-3xl mx-auto fade-in">
+            <span class="bg-amber-500 text-emerald-950 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Now Serving Jammu & Kashmir</span>
+            <h2 class="text-4xl md:text-5xl font-extrabold mt-4 mb-6 leading-tight">Fresh Grocery & Daily Essentials Delivered To Your Home</h2>
+            <p class="text-lg text-emerald-100 mb-8">From farm-fresh Kashmiri fruits to premium cosmetics and daily pulses, we provide the best quality at the most reasonable retail prices.</p>
+            <a href="#catalog" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold px-8 py-3 rounded-lg shadow-lg transition transform hover:-translate-y-0.5 inline-block">Explore Catalog</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <i class="fa-solid fa-truck text-4xl text-emerald-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fast Delivery</h3>
+                    <p class="text-gray-600">Quick and reliable delivery to your doorstep within 24-48 hours</p>
+                </div>
+                <div class="text-center">
+                    <i class="fa-solid fa-star text-4xl text-amber-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Premium Quality</h3>
+                    <p class="text-gray-600">Handpicked products sourced directly from trusted suppliers</p>
+                </div>
+                <div class="text-center">
+                    <i class="fa-solid fa-tag text-4xl text-emerald-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Best Prices</h3>
+                    <p class="text-gray-600">Competitive pricing with regular discounts and seasonal offers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="catalog" class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Product Catalog</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Explore our wide range of fresh groceries, daily essentials, and premium products</p>
+            </div>
+
+            <!-- Product Categories -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Fresh Fruits & Vegetables -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-green-400 to-emerald-600 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-leaf text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Fresh Fruits & Vegetables</h3>
+                        <p class="text-gray-600 text-sm mb-4">Farm-fresh Kashmiri apples, pomegranates, walnuts, and seasonal vegetables</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Kashmiri Apples</li>
+                            <li>✓ Organic Vegetables</li>
+                            <li>✓ Premium Walnuts</li>
+                            <li>✓ Seasonal Produce</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+
+                <!-- Grocery & Pulses -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-amber-300 to-orange-500 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-bag-shopping text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Grocery & Pulses</h3>
+                        <p class="text-gray-600 text-sm mb-4">Essential groceries including rice, flour, pulses, and cooking oils</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Rice & Flour</li>
+                            <li>✓ Pulses & Lentils</li>
+                            <li>✓ Cooking Oils</li>
+                            <li>✓ Spices & Seasonings</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+
+                <!-- Cosmetics & Personal Care -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-pink-400 to-rose-500 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-spa text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Cosmetics & Personal Care</h3>
+                        <p class="text-gray-600 text-sm mb-4">Premium beauty and personal care products for everyday use</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Skincare Products</li>
+                            <li>✓ Hair Care</li>
+                            <li>✓ Bath & Body</li>
+                            <li>✓ Premium Brands</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+
+                <!-- Dairy & Beverages -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-blue-300 to-cyan-500 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-milk-glass text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Dairy & Beverages</h3>
+                        <p class="text-gray-600 text-sm mb-4">Fresh dairy products, milk, yogurt, tea, coffee, and beverages</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Fresh Milk</li>
+                            <li>✓ Yogurt & Cheese</li>
+                            <li>✓ Tea & Coffee</li>
+                            <li>✓ Soft Drinks</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+
+                <!-- Bakery & Snacks -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-yellow-300 to-amber-500 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-bread-slice text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Bakery & Snacks</h3>
+                        <p class="text-gray-600 text-sm mb-4">Fresh bakery items, cookies, snacks, and ready-to-eat foods</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Fresh Bread</li>
+                            <li>✓ Baked Goods</li>
+                            <li>✓ Premium Snacks</li>
+                            <li>✓ Ready-to-Eat</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+
+                <!-- Household & Kitchen -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow">
+                    <div class="bg-gradient-to-br from-purple-400 to-indigo-600 h-40 flex items-center justify-center">
+                        <i class="fa-solid fa-kitchen-set text-white text-5xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Household & Kitchen</h3>
+                        <p class="text-gray-600 text-sm mb-4">Cleaning supplies, kitchen essentials, and household products</p>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>✓ Cleaning Products</li>
+                            <li>✓ Detergents</li>
+                            <li>✓ Kitchen Tools</li>
+                            <li>✓ Home Essentials</li>
+                        </ul>
+                        <button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2 rounded transition">View Products</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">About Awan General Store</h2>
+                    <p class="text-gray-600 mb-4">Awan General Store is your trusted neighborhood grocery and essentials store serving Jammu & Kashmir with pride and dedication.</p>
+                    <p class="text-gray-600 mb-4">We specialize in providing high-quality fresh fruits, vegetables, dairy products, cosmetics, and daily essentials at competitive prices. Our commitment is to bring fresh, authentic, and premium products directly to your home.</p>
+                    <p class="text-gray-600 mb-6">With years of experience in the retail business, we understand your needs and ensure every product meets our strict quality standards.</p>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-check-circle text-emerald-600 text-lg"></i>
+                            <span>100% Fresh & Authentic Products</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-check-circle text-emerald-600 text-lg"></i>
+                            <span>Competitive & Fair Pricing</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-check-circle text-emerald-600 text-lg"></i>
+                            <span>Fast & Reliable Delivery</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-check-circle text-emerald-600 text-lg"></i>
+                            <span>Excellent Customer Service</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-lg h-96 flex items-center justify-center">
+                    <i class="fa-solid fa-shop text-white text-8xl opacity-30"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What Our Customers Say</h2>
+                <p class="text-gray-600">Real reviews from satisfied customers</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Excellent quality products and very fast delivery. Highly recommended!"</p>
+                    <p class="font-bold text-gray-800">- Rajesh Kumar</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Fresh Kashmiri fruits with authentic taste. The best grocery store in J&K!"</p>
+                    <p class="font-bold text-gray-800">- Priya Singh</p>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Great prices and amazing customer service. My go-to store for daily essentials!"</p>
+                    <p class="font-bold text-gray-800">- Mohammad Ahmed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-gray-600">We'd love to hear from you. Contact us today!</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-map-location-dot text-emerald-600 text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Address</h3>
+                            <p class="text-gray-600">Awan General Store<br>Main Market, Srinagar<br>Jammu & Kashmir, India</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-phone text-emerald-600 text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Phone</h3>
+                            <p class="text-gray-600">+91 9876 543 210<br>+91 1912 345 678</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-envelope text-emerald-600 text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Email</h3>
+                            <p class="text-gray-600">info@awanstore.com<br>support@awanstore.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-clock text-emerald-600 text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-bold text-lg mb-1">Business Hours</h3>
+                            <p class="text-gray-600">Monday - Sunday<br>6:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Your Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-emerald-600">
+                    <input type="email" placeholder="Your Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-emerald-600">
+                    <input type="text" placeholder="Subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-emerald-600">
+                    <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-emerald-600"></textarea>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-white py-8 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fa-solid fa-shop text-2xl text-amber-400"></i>
+                        <h3 class="text-xl font-bold">Awan General Store</h3>
+                    </div>
+                    <p class="text-emerald-200 text-sm">Your trusted daily partner for premium quality groceries and essentials in Jammu & Kashmir.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-emerald-200">
+                        <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
+                        <li><a href="#catalog" class="hover:text-amber-400 transition">Catalog</a></li>
+                        <li><a href="#about" class="hover:text-amber-400 transition">About</a></li>
+                        <li><a href="#contact" class="hover:text-amber-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-amber-400 transition"><i class="fa-brands fa-facebook text-2xl"></i></a>
+                        <a href="#" class="hover:text-amber-400 transition"><i class="fa-brands fa-twitter text-2xl"></i></a>
+                        <a href="#" class="hover:text-amber-400 transition"><i class="fa-brands fa-instagram text-2xl"></i></a>
+                        <a href="#" class="hover:text-amber-400 transition"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-emerald-700 pt-8 text-center text-sm text-emerald-200">
+                <p>&copy; 2024 Awan General Store. All rights reserved. | Designed with <i class="fa-solid fa-heart text-red-500"></i> for J&K</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
